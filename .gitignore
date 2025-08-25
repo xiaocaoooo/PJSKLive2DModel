@@ -1,2 +1,9 @@
 model
 error.log
+# PyInstaller构建文件
+PJSKLive2DModelDownloader.spec
+build/
+dist/
+*.exe
+*.manifest
+*.log
